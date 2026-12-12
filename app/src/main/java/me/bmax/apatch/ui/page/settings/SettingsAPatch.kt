@@ -150,7 +150,7 @@ fun SettingScreenAPatch(
                     summary = "Show a background image with a glass theme",
                     icon = Icons.Filled.Image,
                     checked = AppBackgroundStore.enabled,
-                    onCheckedChange = { AppBackgroundStore.setEnabled(it) }
+                    onCheckedChange = { AppBackgroundStore.updateEnabled(it) }
                 )
                 ActionItem(
                     icon = Icons.Filled.Image,

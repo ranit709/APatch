@@ -38,7 +38,7 @@ object AppBackgroundStore {
     )
         private set
 
-    fun setEnabled(value: Boolean) {
+    fun updateEnabled(value: Boolean) {
         APApplication.sharedPreferences.edit().putBoolean(PREF_ENABLED, value).apply()
         enabled = value
     }
