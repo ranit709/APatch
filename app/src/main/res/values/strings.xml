@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">APatch</string>
+    <string name="app_name" translatable="false">A.C MODS</string>
+    <string name="about_modified_by" translatable="false">Modified by A.C MODS</string>
+    <string name="about_credit_original" translatable="false">Based on APatch by bmax121 and contributors · GPLv3</string>
 
     <string name="home">Home</string>
 

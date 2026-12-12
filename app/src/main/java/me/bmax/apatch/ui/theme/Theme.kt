@@ -1,5 +1,7 @@
 package me.bmax.apatch.ui.theme
 
+import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.fillMaxSize
 import android.content.SharedPreferences
 import android.os.Build
 import androidx.activity.ComponentActivity
@@ -97,7 +99,12 @@ fun APatchAppTheme(
 
             UiMode.APatch -> APatchTheme(
                 darkThemeOverride = isInDarkTheme(),
-            ) { preservedContent(content) }
+            ) {
+                androidx.compose.foundation.layout.Box(Modifier.fillMaxSize()) {
+                    if (AppBackgroundStore.enabled) AppBackground()
+                    preservedContent(content)
+                }
+            }
         }
     }
 }

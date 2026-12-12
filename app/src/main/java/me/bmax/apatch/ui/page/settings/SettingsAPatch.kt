@@ -1,5 +1,11 @@
 package me.bmax.apatch.ui.page.settings
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.RestartAlt
+import me.bmax.apatch.ui.theme.AppBackgroundStore
 import android.widget.Toast
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -132,14 +138,39 @@ fun SettingScreenAPatch(
                         onCheckedChange = { viewModel.setWebDebugging(it) }
                     )
                 }
-                // Check Update
+                // Appearance: background image + in-app logo
+                val bgPicker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
+                    if (uri != null) AppBackgroundStore.import(context, uri, AppBackgroundStore.BG_FILE)
+                }
+                val logoPicker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
+                    if (uri != null) AppBackgroundStore.import(context, uri, AppBackgroundStore.LOGO_FILE)
+                }
                 SwitchItem(
-                    title = stringResource(R.string.settings_check_update),
-                    summary = stringResource(R.string.settings_check_update_summary),
-                    icon = Icons.Filled.Update,
-                    checked = uiState.checkUpdate,
-                    onCheckedChange = { isChecked ->
-                        viewModel.setCheckUpdate(isChecked)
+                    title = "Background image",
+                    summary = "Show a background image with a glass theme",
+                    icon = Icons.Filled.Image,
+                    checked = AppBackgroundStore.enabled,
+                    onCheckedChange = { AppBackgroundStore.setEnabled(it) }
+                )
+                ActionItem(
+                    icon = Icons.Filled.Image,
+                    title = "Choose background",
+                    summary = "Pick any image from your gallery",
+                    onClick = { bgPicker.launch("image/*") }
+                )
+                ActionItem(
+                    icon = Icons.Filled.AccountCircle,
+                    title = "Choose logo",
+                    summary = "Pick the logo shown on the About page",
+                    onClick = { logoPicker.launch("image/*") }
+                )
+                ActionItem(
+                    icon = Icons.Filled.RestartAlt,
+                    title = "Reset background and logo",
+                    summary = "Go back to the default images",
+                    onClick = {
+                        AppBackgroundStore.reset(context, AppBackgroundStore.BG_FILE)
+                        AppBackgroundStore.reset(context, AppBackgroundStore.LOGO_FILE)
                     }
                 )
 

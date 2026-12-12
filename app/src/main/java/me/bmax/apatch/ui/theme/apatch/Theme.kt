@@ -1,5 +1,6 @@
 package me.bmax.apatch.ui.theme.apatch
 
+import me.bmax.apatch.ui.theme.glass
 import android.os.Build
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -213,7 +214,8 @@ fun APatchTheme(
         refreshTheme.postValue(false)
     }
 
-    val darkTheme = darkThemeOverride ?: if (darkThemeFollowSys) {
+    val bgOn = me.bmax.apatch.ui.theme.AppBackgroundStore.enabled
+    val darkTheme = if (bgOn) true else darkThemeOverride ?: if (darkThemeFollowSys) {
         isSystemInDarkTheme()
     } else {
         nightModeEnabled
@@ -225,8 +227,9 @@ fun APatchTheme(
         dynamic ?: if (darkTheme) preset.darkAccent else preset.lightAccent
     }
 
-    val colors = remember(darkTheme, accentColor) {
-        if (darkTheme) buildDarkColors(accentColor) else buildLightColors(accentColor)
+    val colors = remember(darkTheme, accentColor, bgOn) {
+        val base = if (darkTheme) buildDarkColors(accentColor) else buildLightColors(accentColor)
+        if (bgOn) base.glass() else base
     }
 
     SystemBarStyle(darkMode = darkTheme)

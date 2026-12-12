@@ -151,7 +151,6 @@ internal fun HomeScreenAPatch(modifier: Modifier, viewModel: HomeViewModel) {
                     state.newVersionInfo?.let { UpdateCard(it) }
                 }
                 InfoCard(state)
-                APatchLearnMoreCard()
             }
         }
     }

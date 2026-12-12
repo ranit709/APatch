@@ -55,13 +55,6 @@ fun HomeScreen(
 
 @Composable
 internal fun rememberCheckUpdate(): Boolean {
-    val prefs = APApplication.sharedPreferences
-    val enabled by produceState(initialValue = prefs.getBoolean("check_update", true)) {
-        val listener = SharedPreferences.OnSharedPreferenceChangeListener { p, key ->
-            if (key == "check_update") value = p.getBoolean(key, true)
-        }
-        prefs.registerOnSharedPreferenceChangeListener(listener)
-        awaitDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
-    }
-    return enabled
+    // Update checking is disabled in this build.
+    return false
 }

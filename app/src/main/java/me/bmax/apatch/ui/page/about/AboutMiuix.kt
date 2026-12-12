@@ -121,44 +121,6 @@ fun AboutScreenMiuix() {
                 Spacer(modifier = Modifier.height(20.dp))
             }
 
-            item {
-                Card(
-                    modifier = Modifier.padding(horizontal = 16.dp)
-                ) {
-                    LinkItem(
-                        title = stringResource(R.string.about_github),
-                        summary = stringResource(R.string.about_github_summary),
-                        icon = painterResource(R.drawable.github)
-                    ) {
-                        uriHandler.openUri("https://github.com/bmax121/APatch")
-                    }
-
-                    LinkItem(
-                        title = stringResource(R.string.about_telegram_channel),
-                        summary = stringResource(R.string.about_telegram_channel_summary),
-                        icon = painterResource(R.drawable.channel)
-                    ) {
-                        uriHandler.openUri("https://t.me/APatchChannel")
-                    }
-
-                    LinkItem(
-                        title = stringResource(R.string.about_weblate),
-                        summary = stringResource(R.string.about_weblate_summary),
-                        icon = painterResource(R.drawable.weblate)
-                    ) {
-                        uriHandler.openUri("https://hosted.weblate.org/engage/APatch")
-                    }
-
-                    LinkItem(
-                        title = stringResource(R.string.about_telegram_group),
-                        summary = stringResource(R.string.about_telegram_group_summary),
-                        icon = painterResource(R.drawable.telegram)
-                    ) {
-                        uriHandler.openUri("https://t.me/apatch_discuss")
-                    }
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-            }
 
             item {
                 Card(

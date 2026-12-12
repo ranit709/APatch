@@ -182,7 +182,22 @@ internal fun APatchDockLayout(
                                 Modifier.background(colors.surfaceDock)
                             }
                         )
-                        .border(1.dp, colors.border, dockShape)
+                        .then(
+                            if (me.bmax.apatch.ui.theme.AppBackgroundStore.enabled) {
+                                Modifier.border(
+                                    1.dp,
+                                    androidx.compose.ui.graphics.Brush.verticalGradient(
+                                        listOf(
+                                            androidx.compose.ui.graphics.Color.White.copy(alpha = 0.55f),
+                                            androidx.compose.ui.graphics.Color.White.copy(alpha = 0.08f),
+                                        )
+                                    ),
+                                    dockShape,
+                                )
+                            } else {
+                                Modifier.border(1.dp, colors.border, dockShape)
+                            }
+                        )
                         .padding(dockInset)
                         .selectableGroup(),
                     horizontalArrangement = Arrangement.spacedBy(4.dp),

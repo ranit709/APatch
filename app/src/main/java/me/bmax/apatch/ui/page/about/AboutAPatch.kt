@@ -1,5 +1,7 @@
 package me.bmax.apatch.ui.page.about
 
+import androidx.compose.runtime.remember
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -80,11 +82,26 @@ internal fun AboutScreenAPatch() {
                     .border(2.dp, colors.accentBorder, CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.ic_launcher_foreground),
-                    contentDescription = "icon",
-                    modifier = Modifier.scale(1.4f),
-                )
+                val logoCtx = androidx.compose.ui.platform.LocalContext.current
+                val customLogo = remember(me.bmax.apatch.ui.theme.AppBackgroundStore.version) {
+                    me.bmax.apatch.ui.theme.AppBackgroundStore.load(
+                        logoCtx, me.bmax.apatch.ui.theme.AppBackgroundStore.LOGO_FILE, 512
+                    )
+                }
+                if (customLogo != null) {
+                    Image(
+                        bitmap = customLogo,
+                        contentDescription = "icon",
+                        contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize(),
+                    )
+                } else {
+                    Image(
+                        painter = painterResource(id = R.drawable.ic_launcher_foreground),
+                        contentDescription = "icon",
+                        modifier = Modifier.scale(1.4f),
+                    )
+                }
             }
 
             Spacer(modifier = Modifier.height(18.dp))
@@ -126,96 +143,19 @@ internal fun AboutScreenAPatch() {
 
             Spacer(modifier = Modifier.height(24.dp))
 
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    APButton(
-                        onClick = { uriHandler.openUri("https://t.me/APatchChannel") },
-                        variant = APButtonVariant.Tonal,
-                        modifier = Modifier.weight(1f),
-                    ) {
-                        APIcon(
-                            painter = painterResource(id = R.drawable.telegram),
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp),
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        APText(
-                            text = stringResource(id = R.string.about_telegram_channel),
-                            style = APatchTheme.typography.labelLarge,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-
-                    APButton(
-                        onClick = { uriHandler.openUri("https://t.me/apatch_discuss") },
-                        variant = APButtonVariant.Tonal,
-                        modifier = Modifier.weight(1f),
-                    ) {
-                        APIcon(
-                            painter = painterResource(id = R.drawable.telegram),
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp),
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        APText(
-                            text = stringResource(id = R.string.about_telegram_group),
-                            style = APatchTheme.typography.labelLarge,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
-
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    APButton(
-                        onClick = { uriHandler.openUri("https://github.com/bmax121/APatch") },
-                        variant = APButtonVariant.Secondary,
-                        modifier = Modifier.weight(1f),
-                    ) {
-                        APIcon(
-                            painter = painterResource(id = R.drawable.github),
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp),
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        APText(
-                            text = stringResource(id = R.string.about_github),
-                            style = APatchTheme.typography.labelLarge,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-
-                    APButton(
-                        onClick = { uriHandler.openUri("https://hosted.weblate.org/engage/APatch") },
-                        variant = APButtonVariant.Secondary,
-                        modifier = Modifier.weight(1f),
-                    ) {
-                        APIcon(
-                            painter = painterResource(id = R.drawable.weblate),
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp),
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        APText(
-                            text = stringResource(id = R.string.about_weblate),
-                            style = APatchTheme.typography.labelLarge,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
-            }
+            APText(
+                text = stringResource(id = R.string.about_modified_by),
+                style = APatchTheme.typography.labelLarge,
+                color = colors.textPrimary,
+                textAlign = TextAlign.Center,
+            )
+            Spacer(modifier = Modifier.height(6.dp))
+            APText(
+                text = stringResource(id = R.string.about_credit_original),
+                style = APatchTheme.typography.bodySmall,
+                color = colors.textSecondary,
+                textAlign = TextAlign.Center,
+            )
 
             Spacer(modifier = Modifier.height(22.dp))
 

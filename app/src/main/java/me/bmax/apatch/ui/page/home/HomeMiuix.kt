@@ -163,7 +163,6 @@ fun HomeScreenMiuix(
                         UpdateCard(uiState)
                     }
                     InfoCard(uiState)
-                    LearnMoreCard()
                 }
             }
         }
