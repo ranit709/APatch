@@ -141,7 +141,7 @@ fun APApplication.State.toAPatchCardState(managerVersion: Pair<String, Long>): A
             icon = Icons.Outlined.SystemUpdate,
             iconDesc = "Need Update",
             title = R.string.home_need_update,
-            subtitle = "APatch: ${Version.installedApdVString} → ${managerVersion.second}",
+            subtitle = "Dragon Patch: ${Version.installedApdVString} → ${managerVersion.second}",
             buttonText = R.string.home_ap_cando_update,
             buttonAction = APatchAction.UPDATE
         )

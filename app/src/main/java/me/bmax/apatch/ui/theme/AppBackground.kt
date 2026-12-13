@@ -1,5 +1,7 @@
 package me.bmax.apatch.ui.theme
 
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.res.imageResource
 import android.content.Context
 import android.graphics.BitmapFactory
 import android.net.Uri
@@ -32,6 +34,8 @@ object AppBackgroundStore {
 
     var version by mutableIntStateOf(0)
         private set
+
+    var currentBitmap by mutableStateOf<ImageBitmap?>(null)
 
     var enabled by mutableStateOf(
         APApplication.sharedPreferences.getBoolean(PREF_ENABLED, true)
@@ -79,22 +83,15 @@ fun AppBackground(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val version = AppBackgroundStore.version
     val custom = remember(version) { AppBackgroundStore.load(context, AppBackgroundStore.BG_FILE) }
+    val bitmap = custom ?: ImageBitmap.imageResource(R.drawable.bg_default)
+    SideEffect { AppBackgroundStore.currentBitmap = bitmap }
     Box(modifier.fillMaxSize().background(Color.Black)) {
-        if (custom != null) {
-            Image(
-                bitmap = custom,
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize(),
-            )
-        } else {
-            Image(
-                painter = painterResource(R.drawable.bg_default),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier.fillMaxSize(),
-            )
-        }
+        Image(
+            bitmap = bitmap,
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.fillMaxSize(),
+        )
         Box(Modifier.fillMaxSize().background(Color(0x55000000)))
     }
 }

@@ -91,7 +91,7 @@ fun TerminalScreenMiuix(
                                 val format = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault())
                                 val file = File(
                                     Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
-                                    "APatch_${taskType.name}_${format.format(Date())}.log"
+                                    "dragonpatch_${taskType.name}_${format.format(Date())}.log"
                                 )
                                 file.writeText(viewModel.getFullLog())
                                 withContext(Dispatchers.Main) {

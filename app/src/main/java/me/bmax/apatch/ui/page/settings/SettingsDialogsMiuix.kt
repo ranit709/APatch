@@ -93,7 +93,7 @@ fun LogDialogMiuix(viewModel: SettingsViewModel) {
                     onClick = {
                         val formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd_HH_mm")
                         val current = LocalDateTime.now().format(formatter)
-                        exportBugreportLauncher.launch("APatch_bugreport_${current}.tar.gz")
+                        exportBugreportLauncher.launch("dragonpatch_bugreport_${current}.tar.gz")
                     },
                     startAction = {
                         Icon(

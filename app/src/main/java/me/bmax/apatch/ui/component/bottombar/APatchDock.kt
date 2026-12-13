@@ -1,5 +1,10 @@
 package me.bmax.apatch.ui.component.bottombar
 
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.layout.findRootCoordinates
+import androidx.compose.ui.unit.toSize
+import me.bmax.apatch.ui.theme.AppBackgroundStore
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
@@ -179,6 +184,11 @@ internal fun APatchDockLayout(
                 val itemWidthPx = if (count > 0) rowWidthPx / count else 0f
                 val lens = remember { Animatable(0f) }
                 var dragging by remember { mutableStateOf(false) }
+                var lensBoxPos by remember { mutableStateOf(Offset.Zero) }
+                var lensRootSize by remember { mutableStateOf(Size.Zero) }
+                val lensRenderer = remember {
+                    if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU) LiquidLensRenderer() else null
+                }
                 LaunchedEffect(selectedPage, itemWidthPx) {
                     if (!dragging && itemWidthPx > 0f) {
                         lens.animateTo(selectedPage * itemWidthPx, spring(dampingRatio = 0.62f, stiffness = 260f))
@@ -254,6 +264,10 @@ internal fun APatchDockLayout(
                                     }
                                 }
                             }
+                            .onGloballyPositioned { coords ->
+                                lensBoxPos = coords.positionInRoot()
+                                lensRootSize = coords.findRootCoordinates().size.toSize()
+                            }
                             .drawBehind {
                                 if (itemWidthPx > 0f) {
                                     val pad = 2.dp.toPx()
@@ -263,27 +277,44 @@ internal fun APatchDockLayout(
                                     val cx = lens.value + itemWidthPx / 2f
                                     val topLeft = Offset(cx - w / 2f, size.height / 2f - h / 2f)
                                     val radius = CornerRadius(h / 2f, h / 2f)
-                                    drawRoundRect(
-                                        brush = Brush.verticalGradient(
-                                            listOf(Color.White.copy(alpha = 0.40f), Color.White.copy(alpha = 0.14f)),
-                                            startY = topLeft.y,
-                                            endY = topLeft.y + h,
-                                        ),
-                                        topLeft = topLeft,
-                                        size = Size(w, h),
-                                        cornerRadius = radius,
-                                    )
-                                    drawRoundRect(
-                                        brush = Brush.verticalGradient(
-                                            listOf(Color.White.copy(alpha = 0.85f), Color.White.copy(alpha = 0.15f)),
-                                            startY = topLeft.y,
-                                            endY = topLeft.y + h,
-                                        ),
-                                        topLeft = topLeft,
-                                        size = Size(w, h),
-                                        cornerRadius = radius,
-                                        style = Stroke(width = 1.2.dp.toPx()),
-                                    )
+                                    val bmp = AppBackgroundStore.currentBitmap
+                                    val renderer = lensRenderer
+                                    if (renderer != null && bmp != null && lensRootSize.width > 0f) {
+                                        renderer.draw(
+                                            scope = this,
+                                            bitmap = bmp,
+                                            rootSize = lensRootSize,
+                                            boxPos = lensBoxPos,
+                                            center = Offset(cx, size.height / 2f),
+                                            half = Size(w / 2f, h / 2f),
+                                            radius = h / 2f,
+                                            zoom = 1.28f,
+                                            dim = 0.667f,
+                                            density = this.density,
+                                        )
+                                    } else {
+                                        drawRoundRect(
+                                            brush = Brush.verticalGradient(
+                                                listOf(Color.White.copy(alpha = 0.40f), Color.White.copy(alpha = 0.14f)),
+                                                startY = topLeft.y,
+                                                endY = topLeft.y + h,
+                                            ),
+                                            topLeft = topLeft,
+                                            size = Size(w, h),
+                                            cornerRadius = radius,
+                                        )
+                                        drawRoundRect(
+                                            brush = Brush.verticalGradient(
+                                                listOf(Color.White.copy(alpha = 0.85f), Color.White.copy(alpha = 0.15f)),
+                                                startY = topLeft.y,
+                                                endY = topLeft.y + h,
+                                            ),
+                                            topLeft = topLeft,
+                                            size = Size(w, h),
+                                            cornerRadius = radius,
+                                            style = Stroke(width = 1.2.dp.toPx()),
+                                        )
+                                    }
                                 }
                             },
                     ) {

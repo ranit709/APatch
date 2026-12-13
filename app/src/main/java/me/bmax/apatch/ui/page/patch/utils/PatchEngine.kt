@@ -440,7 +440,7 @@ class PatchEngine(
         Log.d(TAG, "starting patching...")
         val apVer = Version.getManagerVersion().second
         val rand = (1..4).map { ('a'..'z').random() }.joinToString("")
-        val outFilename = "apatch_patched_${apVer}_${BuildConfig.buildKPV}_${rand}.img"
+        val outFilename = "dragonpatch_patched_${apVer}_${BuildConfig.buildKPV}_${rand}.img"
 
         val logs = streamShellOutput(onLog)
         logs.add("****************************")
