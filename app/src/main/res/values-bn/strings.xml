@@ -17,7 +17,7 @@
     <string name="apatch_version">সংস্করণ %s</string>
     <string name="apatch_version_update">সংস্করণ %1$s → %2$s</string>
     <string name="home_su_path">এক্সিকিউটেবল su</string>
-    <string name="home_apatch_version">APatch সংস্করণ</string>
+    <string name="home_apatch_version">Dragon Patch সংস্করণ</string>
     <string name="home_ap_cando_update">হালনাগাদ</string>
     <string name="home_ap_cando_uninstall">আনইনস্টল করুন</string>
     <string name="patch_warnning">ইনস্টলেশন ঝুঁকিপূর্ণ, অনুগ্রহ করে নিশ্চিত করুন যে আপনার ডেটা ব্যাকআপ করা আছে।</string>
@@ -72,7 +72,7 @@
     <string name="kpm_kp_not_installed">কার্নেল প্যাচ ইনস্টল করা নেই</string>
     <string name="kpm_load_toast_failed">লোড ব্যর্থ হয়েছে</string>
     <string name="kpm_load_toast_succ">লোড সফল</string>
-    <string name="su_pkg_excluded_setting_summary">এই অপশনটি দ্বারা APatch App এর ভিতরে মডিউল দ্বারা পরিবর্তন হওয়া ফাইল পুনরুদ্ধার করতে পারবে।</string>
+    <string name="su_pkg_excluded_setting_summary">এই অপশনটি দ্বারা Dragon Patch App এর ভিতরে মডিউল দ্বারা পরিবর্তন হওয়া ফাইল পুনরুদ্ধার করতে পারবে।</string>
     <string name="su_show_system_apps">সিস্টেম অ্যাপ দেখাও</string>
     <string name="kpm_apm_empty">কোনো মডিউল লোড করা হয়নি</string>
     <string name="apm_overlay_fs_not_available">কার্নেল দ্বারা OverlayFS বন্ধ হওয়ার কারণে মডিউলগুলি পাওয়া যায়নি!</string>
@@ -127,7 +127,7 @@
     <string name="patch_item_kernel">কার্নেল</string>
     <string name="kpm_embed">বসান</string>
     <string name="kpm_control">নিয়ন্ত্রন</string>
-    <string name="hide_apatch_manager">APatch ম্যানেজারকে লুকান</string>
+    <string name="hide_apatch_manager">Dragon Patch ম্যানেজারকে লুকান</string>
     <string name="hide_apatch_manager_summary">রেন্ডম প্যাকেজ আইডি এবং কাস্টম অ্যাপ লেবেল সহ নতুন প্রক্সি অ্যাপ ইনস্টল করুন</string>
     <string name="hide_apatch_dialog_new_manager_name">নতুন ম্যানেজারের নাম</string>
     <string name="hide_apatch_dialog_summary">এটি লঞ্চারে দেখানো নতুন অ্যাপ লেবেল হিসেবে ব্যবহার করা হবে</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">আলোচনার জন্য আমাদের কমিউনিটিতে যোগ দিন</string>
     <string name="settings_jailbreak_reboot_warning">আপনি জেলব্রেক মোডে আছেন। রিবুট করলে রুট অ্যাক্সেস হারাবেন এবং ডিভাইস চালু হওয়ার পরে আবার জেলব্রেক করতে হবে। তবুও রিবুট করবেন?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch ডিফল্ট ইন্টারফেস</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch ডিফল্ট ইন্টারফেস</string>
     <string name="mode_select_page_ota_url">OTA URL থেকে এক্সট্র্যাক্ট ও প্যাচ করুন</string>
     <string name="mode_install_method_ota_url_summary">একটি OTA URL থেকে বুট ইমেজ এক্সট্র্যাক্ট করে সরাসরি প্যাচ করুন</string>
     <string name="action_enter_ota_url">OTA URL লিখুন</string>

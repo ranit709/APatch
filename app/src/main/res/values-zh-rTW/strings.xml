@@ -22,9 +22,9 @@
     <string name="home_install_unknown">未安裝或未鑒權</string>
     <string name="apm_uninstall_confirm">確定要解除安裝「%s」模組？</string>
     <string name="su_pkg_excluded_setting_title">排除修改</string>
-    <string name="home_click_to_learn_apatch">學習有關 APatch 的功能及使用方式</string>
+    <string name="home_click_to_learn_apatch">學習有關 Dragon Patch 的功能及使用方式</string>
     <string name="apm_version">版本</string>
-    <string name="su_pkg_excluded_setting_summary">啟用此選項將允許 APatch 還原此應用程式被模組修改的任何檔案。</string>
+    <string name="su_pkg_excluded_setting_summary">啟用此選項將允許 Dragon Patch 還原此應用程式被模組修改的任何檔案。</string>
     <string name="home_installing">安裝中</string>
     <string name="apm_start_downloading">開始下載 %s</string>
     <string name="su_pkg_excluded_label">忽略</string>
@@ -40,7 +40,7 @@
     <string name="su_refresh">重新整理</string>
     <string name="su_show_system_apps">顯示系統應用程式</string>
     <string name="home_ap_cando_install">安裝</string>
-    <string name="home_learn_apatch">深入瞭解 APatch</string>
+    <string name="home_learn_apatch">深入瞭解 Dragon Patch</string>
     <string name="apm_failed_to_disable">無法停用「%s」模組</string>
     <string name="home_click_to_install">點擊以開始安裝</string>
     <string name="home_selinux_status_unknown">未知</string>
@@ -78,7 +78,7 @@
     <string name="apm">AP模組</string>
     <string name="safe_mode">安全模式</string>
     <string name="super_key">超級密鑰</string>
-    <string name="home_apatch_version">APatch 版本</string>
+    <string name="home_apatch_version">Dragon Patch 版本</string>
     <string name="patch_set_superkey">設定超級密鑰</string>
     <string name="home_su_path">可執行 SU 路徑</string>
     <string name="home_patch_next_step">下一步</string>
@@ -124,7 +124,7 @@
     <string name="patch_item_kpimg_version">版本：</string>
     <string name="patch_item_kpimg_comile_time">時間：</string>
     <string name="patch_item_kpimg_config">設定：</string>
-    <string name="hide_apatch_manager">隱藏 APatch 管理器</string>
+    <string name="hide_apatch_manager">隱藏 Dragon Patch 管理器</string>
     <string name="hide_apatch_dialog_new_manager_name">新管理器名稱</string>
     <string name="hide_apatch_dialog_summary">它將用作啟動器中顯示的新應用程式標籤</string>
     <string name="hide_apatch_manager_summary">使用隨機套件 ID 和自訂應用程式標籤安裝新的代理應用程式</string>
@@ -366,8 +366,8 @@
     <string name="about_telegram_channel_summary">取得最新的發布資訊與動態</string>
     <string name="about_telegram_group_summary">加入 Telegram 群組參與技術交流</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch 預設介面</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch 預設介面</string>
     <string name="webui_download_complete">已下載 %1$s</string>
     <string name="webui_download_failed">下載失敗：%1$s</string>
 </resources>

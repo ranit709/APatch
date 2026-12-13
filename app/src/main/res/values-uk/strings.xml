@@ -10,7 +10,7 @@
     <string name="reboot_bootloader">Перезавантаження в завантажувач</string>
     <string name="reboot_download">Перезавантаження в режим завантаження</string>
     <string name="about">Про</string>
-    <string name="home_learn_apatch">Дізнайтеся більше про APatch</string>
+    <string name="home_learn_apatch">Дізнайтеся більше про Dragon Patch</string>
     <string name="safe_mode">Безпечний режим</string>
     <string name="super_key">СуперКлюч</string>
     <string name="patch_set_superkey">Встановити SuperKey</string>
@@ -54,11 +54,11 @@
     <string name="apm_start_downloading">Початок завантаження %s</string>
     <string name="patch_warnning">Інсталяція має ризики. Будь ласка, створіть резервну копію ваших даних.</string>
     <string name="reboot_edl">Перезавантаження в EDL</string>
-    <string name="home_click_to_learn_apatch">Дізнайтеся більше про можливості APatch і про його використання</string>
+    <string name="home_click_to_learn_apatch">Дізнайтеся більше про можливості Dragon Patch і про його використання</string>
     <string name="about_source_code">&lt;p&gt; Перегляньте вихідний код на %1$s&lt;p/&gt; Приєднуйтеся до нашого каналу %2$s&lt;p/&gt; Приєднуйтеся до нашої групи %3$s</string>
     <string name="send_log">Надіслати журнали</string>
     <string name="apatch_version_update">Версія: %1$s → %2$s</string>
-    <string name="home_apatch_version">Версія APatch</string>
+    <string name="home_apatch_version">Версія Dragon Patch</string>
     <string name="home_need_update">Доступне оновлення</string>
     <string name="home_ap_cando_uninstall">Видалити</string>
     <string name="home_ap_cando_install">Встановити</string>
@@ -72,7 +72,7 @@
     <string name="kpm_version">Версія</string>
     <string name="su_title">Суперкористувач</string>
     <string name="su_pkg_excluded_label">Виключити</string>
-    <string name="su_pkg_excluded_setting_summary">Увімкнення цієї опції дозволить APatch відновлювати будь-які файли, змінені модулями цієї програми.</string>
+    <string name="su_pkg_excluded_setting_summary">Увімкнення цієї опції дозволить Dragon Patch відновлювати будь-які файли, змінені модулями цієї програми.</string>
     <string name="su_hide_system_apps">Приховати системні додатки</string>
     <string name="apm_empty">Немає встановлених модулів</string>
     <string name="apm_install">Встановити</string>
@@ -144,7 +144,7 @@
     <string name="setting_reset_su_path">Скинути шлях до файлу su</string>
     <string name="setting_reset_su_new_path">Новий повний шлях</string>
     <string name="apm_webui_open">Відкрити</string>
-    <string name="hide_apatch_manager">Приховати APatch Manager</string>
+    <string name="hide_apatch_manager">Приховати Dragon Patch Manager</string>
     <string name="kpm_embed">Вставити</string>
     <string name="kpm_add_kpm">Додати KPM</string>
     <string name="kpm_install">Встановити</string>
@@ -355,8 +355,8 @@
     <string name="about_telegram_group_summary">Приєднуйтеся до спільноти для обговорень</string>
     <string name="settings_jailbreak_reboot_warning">Ви перебуваєте в режимі jailbreak. Перезавантаження призведе до втрати root-доступу, і після запуску пристрою вам доведеться знову виконати jailbreak. Перезавантажити?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Стандартний інтерфейс APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Стандартний інтерфейс Dragon Patch</string>
     <string name="mode_select_page_ota_url">Видобути та пропатчити з OTA URL</string>
     <string name="mode_install_method_ota_url_summary">Введіть посилання на онлайн OTA, щоб видобути образ Boot і одразу пропатчити його</string>
     <string name="action_enter_ota_url">Ввести OTA URL</string>

@@ -1,5 +1,18 @@
 package me.bmax.apatch.ui.component.bottombar
 
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.foundation.layout.Column
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.drawscope.Stroke
+import kotlin.math.roundToInt
+import kotlinx.coroutines.launch
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
@@ -153,62 +166,140 @@ internal fun APatchDockLayout(
                 exit = slideOutVertically(tween(210)) { it } + fadeOut(tween(170)),
             ) {
                 val dockInset = 6.dp
-                val dockRadius = 24.dp
-                val dockShape = RoundedCornerShape(dockRadius)
-                val itemShape = RoundedCornerShape(dockRadius - dockInset)
-                val showAllLabels = destinations.size == 2
+                val dockShape = RoundedCornerShape(30.dp)
+                val glass = me.bmax.apatch.ui.theme.AppBackgroundStore.enabled || backdrop == null
+                val count = destinations.size
                 val dockWidth by animateDpAsState(
-                    if (showAllLabels) 196.dp else 364.dp,
+                    if (count <= 2) 232.dp else 372.dp,
                     animationSpec = tween(250, easing = FastOutSlowInEasing),
                     label = "dockWidth",
                 )
-                Row(
+                val scope = rememberCoroutineScope()
+                var rowWidthPx by remember { mutableStateOf(0f) }
+                val itemWidthPx = if (count > 0) rowWidthPx / count else 0f
+                val lens = remember { Animatable(0f) }
+                var dragging by remember { mutableStateOf(false) }
+                LaunchedEffect(selectedPage, itemWidthPx) {
+                    if (!dragging && itemWidthPx > 0f) {
+                        lens.animateTo(selectedPage * itemWidthPx, spring(dampingRatio = 0.62f, stiffness = 260f))
+                    }
+                }
+                val lensScale by animateFloatAsState(
+                    if (dragging) 1.12f else 1f,
+                    spring(dampingRatio = 0.6f, stiffness = 300f),
+                    label = "lensScale",
+                )
+                Box(
                     modifier = Modifier
                         .onSizeChanged { dockHeight = with(density) { it.height.toDp() } }
                         .padding(horizontal = 16.dp, vertical = 10.dp)
                         .widthIn(max = dockWidth)
                         .fillMaxWidth()
-                        .height(IntrinsicSize.Min)
-                        .shadow(6.dp, dockShape, ambientColor = colors.scrim, spotColor = colors.scrim)
+                        .shadow(10.dp, dockShape, ambientColor = colors.scrim, spotColor = colors.scrim)
                         .clip(dockShape)
                         .then(
-                            if (backdrop != null) {
+                            if (glass) {
+                                Modifier.background(
+                                    Brush.verticalGradient(
+                                        listOf(Color.White.copy(alpha = 0.26f), Color.White.copy(alpha = 0.08f))
+                                    )
+                                )
+                            } else {
                                 Modifier.blurEffect(
                                     backdrop = backdrop,
                                     shape = dockShape,
                                     blendColor = colors.surfaceDock.copy(alpha = 0.8f),
                                 )
-                            } else {
-                                Modifier.background(colors.surfaceDock)
                             }
                         )
-                        .then(
-                            if (me.bmax.apatch.ui.theme.AppBackgroundStore.enabled) {
-                                Modifier.border(
-                                    1.dp,
-                                    androidx.compose.ui.graphics.Brush.verticalGradient(
-                                        listOf(
-                                            androidx.compose.ui.graphics.Color.White.copy(alpha = 0.55f),
-                                            androidx.compose.ui.graphics.Color.White.copy(alpha = 0.08f),
-                                        )
-                                    ),
-                                    dockShape,
-                                )
-                            } else {
-                                Modifier.border(1.dp, colors.border, dockShape)
-                            }
+                        .border(
+                            1.dp,
+                            Brush.verticalGradient(
+                                listOf(Color.White.copy(alpha = 0.6f), Color.White.copy(alpha = 0.1f))
+                            ),
+                            dockShape,
                         )
-                        .padding(dockInset)
-                        .selectableGroup(),
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        .padding(dockInset),
                 ) {
-                    destinations.forEachIndexed { index, destination ->
-                        DockNavigationItem(
-                            destination,
-                            selected = selectedPage == index,
-                            showAllLabels = showAllLabels,
-                            shape = itemShape,
-                        ) { onSelectPage(index) }
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .onSizeChanged { rowWidthPx = it.width.toFloat() }
+                            .pointerInput(count, itemWidthPx, selectedPage) {
+                                detectHorizontalDragGestures(
+                                    onDragStart = { dragging = true },
+                                    onDragEnd = {
+                                        dragging = false
+                                        if (itemWidthPx > 0f && count > 0) {
+                                            val idx = (lens.value / itemWidthPx).roundToInt().coerceIn(0, count - 1)
+                                            if (idx != selectedPage) {
+                                                onSelectPage(idx)
+                                            } else {
+                                                scope.launch {
+                                                    lens.animateTo(idx * itemWidthPx, spring(dampingRatio = 0.62f, stiffness = 260f))
+                                                }
+                                            }
+                                        }
+                                    },
+                                    onDragCancel = {
+                                        dragging = false
+                                        scope.launch {
+                                            lens.animateTo(selectedPage * itemWidthPx, spring(dampingRatio = 0.62f, stiffness = 260f))
+                                        }
+                                    },
+                                ) { change, dragAmount ->
+                                    change.consume()
+                                    scope.launch {
+                                        lens.snapTo((lens.value + dragAmount).coerceIn(0f, (count - 1).coerceAtLeast(0) * itemWidthPx))
+                                    }
+                                }
+                            }
+                            .drawBehind {
+                                if (itemWidthPx > 0f) {
+                                    val pad = 2.dp.toPx()
+                                    val scale = lensScale
+                                    val w = (itemWidthPx - pad * 2) * scale
+                                    val h = (size.height - pad * 2) * scale
+                                    val cx = lens.value + itemWidthPx / 2f
+                                    val topLeft = Offset(cx - w / 2f, size.height / 2f - h / 2f)
+                                    val radius = CornerRadius(h / 2f, h / 2f)
+                                    drawRoundRect(
+                                        brush = Brush.verticalGradient(
+                                            listOf(Color.White.copy(alpha = 0.40f), Color.White.copy(alpha = 0.14f)),
+                                            startY = topLeft.y,
+                                            endY = topLeft.y + h,
+                                        ),
+                                        topLeft = topLeft,
+                                        size = Size(w, h),
+                                        cornerRadius = radius,
+                                    )
+                                    drawRoundRect(
+                                        brush = Brush.verticalGradient(
+                                            listOf(Color.White.copy(alpha = 0.85f), Color.White.copy(alpha = 0.15f)),
+                                            startY = topLeft.y,
+                                            endY = topLeft.y + h,
+                                        ),
+                                        topLeft = topLeft,
+                                        size = Size(w, h),
+                                        cornerRadius = radius,
+                                        style = Stroke(width = 1.2.dp.toPx()),
+                                    )
+                                }
+                            },
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(IntrinsicSize.Min)
+                                .selectableGroup(),
+                        ) {
+                            destinations.forEachIndexed { index, destination ->
+                                DockNavigationItem(
+                                    destination,
+                                    selected = selectedPage == index,
+                                ) { onSelectPage(index) }
+                            }
+                        }
                     }
                 }
             }
@@ -220,64 +311,39 @@ internal fun APatchDockLayout(
 private fun RowScope.DockNavigationItem(
     destination: BottomBarDestination,
     selected: Boolean,
-    showAllLabels: Boolean,
-    shape: Shape,
     onClick: () -> Unit,
 ) {
-    val colors = APatchTheme.colors
-    val showLabel = showAllLabels || selected
     val label = stringResource(destination.label)
-    val weight by animateFloatAsState(
-        if (selected && !showAllLabels) 1.85f else 1f,
-        animationSpec = tween(250, easing = FastOutSlowInEasing),
-        label = "dockItemWidth",
-    )
-    val selectedBackground by animateColorAsState(
-        if (selected) colors.accentSubtle else Color.Transparent,
-        label = "dockItemBackground",
-    )
-    val iconTint by animateColorAsState(
-        if (selected) colors.accent else colors.textSecondary,
+    val tint by animateColorAsState(
+        if (selected) Color.White else Color.White.copy(alpha = 0.72f),
         label = "dockItemTint",
     )
-    val labelColor by animateColorAsState(
-        if (selected) colors.textPrimary else colors.textSecondary,
-        label = "dockLabelColor",
-    )
-    Row(
+    Column(
         modifier = Modifier
-            .weight(weight)
-            .fillMaxHeight()
-            .heightIn(min = 48.dp)
-            .clip(shape)
-            .background(selectedBackground)
+            .weight(1f)
+            .heightIn(min = 56.dp)
+            .clip(RoundedCornerShape(26.dp))
             .selectable(selected = selected, role = Role.Tab, onClick = onClick)
             .semantics { contentDescription = label }
-            .padding(horizontal = 4.dp),
-        horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
+            .padding(horizontal = 2.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
     ) {
-        Crossfade(selected, Modifier.size(20.dp), animationSpec = tween(190), label = "dockIcon") { active ->
+        Crossfade(selected, Modifier.size(22.dp), animationSpec = tween(190), label = "dockIcon") { active ->
             APIcon(
                 imageVector = if (active) destination.iconSelected else destination.iconNotSelected,
                 contentDescription = null,
-                tint = iconTint,
+                tint = tint,
             )
         }
-        AnimatedVisibility(
-            visible = showLabel,
-            enter = expandHorizontally(tween(250), expandFrom = Alignment.Start) + fadeIn(tween(170, 60)),
-            exit = shrinkHorizontally(tween(230), shrinkTowards = Alignment.Start) + fadeOut(tween(150)),
-        ) {
-            APText(
-                text = label,
-                modifier = Modifier.padding(start = 4.dp).clearAndSetSemantics {},
-                style = APatchTheme.typography.labelMedium,
-                fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
-                color = labelColor,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-        }
+        APText(
+            text = label,
+            modifier = Modifier.clearAndSetSemantics {},
+            style = APatchTheme.typography.labelMedium,
+            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+            color = tint,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
     }
 }

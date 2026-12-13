@@ -11,7 +11,7 @@
     <string name="reboot_recovery">Omstart til gjenoppretting</string>
     <string name="reboot_bootloader">Omstart til oppstartslaster</string>
     <string name="reboot_edl">Omstart til EDL</string>
-    <string name="home_learn_apatch">Lær deg APatch</string>
+    <string name="home_learn_apatch">Lær deg Dragon Patch</string>
     <string name="send_log">Send loggen</string>
     <string name="home_click_to_learn_apatch">Lær mer om funksjonene i AndroidPatch og hvordan det brukes</string>
     <string name="safe_mode">Trygt modus</string>
@@ -60,8 +60,8 @@
     <string name="reboot_download">Start på nytt for å laste ned</string>
     <string name="about_source_code">&lt;p&gt; Vis kildekoden %1$s&lt;p/&gt; Bli med på %2$s kanalen vår &lt;p/&gt; Bli med i%3$s igruppa vår</string>
     <string name="kpm_unload_confirm">Vil du laste ut modulen «%s»?</string>
-    <string name="home_apatch_version">APatch-versjon</string>
-    <string name="su_pkg_excluded_setting_summary">Hvis du aktiverer dette alternativet, kan APatch gjenopprette filer som er endret av modulene i denne appen.</string>
+    <string name="home_apatch_version">Dragon Patch-versjon</string>
+    <string name="su_pkg_excluded_setting_summary">Hvis du aktiverer dette alternativet, kan Dragon Patch gjenopprette filer som er endret av modulene i denne appen.</string>
     <string name="su_pkg_excluded_setting_title">Ekskluder modifikasjoner</string>
     <string name="home_selinux_status_permissive">Tilforlatelig</string>
     <string name="kpm_apm_empty">Ingen modul innlastet</string>
@@ -150,7 +150,7 @@
     <string name="patch_item_bootimg_slot">Spor</string>
     <string name="patch_item_set_skey_label">SuperKey skal være 8–63 tegn lang og inneholde tall og bokstaver, men ingen spesialtegn.</string>
     <string name="hide_apatch_manager_summary">Installer en ny administratorapp med en tilfeldig ID og tilpasset navn</string>
-    <string name="hide_apatch_manager">Skjul APatch Manager</string>
+    <string name="hide_apatch_manager">Skjul Dragon Patch Manager</string>
     <string name="settings_global_namespace_mode">Global navnrom modus</string>
     <string name="patch_item_kpimg_config">Konfig:</string>
     <string name="patch_item_new_extra_kpm">Legg inn på nytt</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Bli med i Telegram-gruppen for tekniske diskusjoner</string>
     <string name="settings_jailbreak_reboot_warning">Du er i jailbreak-modus. En omstart vil fjerne root-tilgang, og du må jailbreake på nytt etter at enheten har startet. Vil du starte på nytt likevel?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch standardgrensesnitt</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch standardgrensesnitt</string>
     <string name="mode_select_page_ota_url">Pakk ut og patch fra OTA-URL</string>
     <string name="mode_install_method_ota_url_summary">Oppgi en OTA-URL for å pakke ut boot-avbildet og patche direkte</string>
     <string name="action_enter_ota_url">Oppgi OTA-URL</string>

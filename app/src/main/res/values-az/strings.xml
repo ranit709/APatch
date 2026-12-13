@@ -10,7 +10,7 @@
     <string name="reboot_download">Yükləmə rejiminə yenidən başlat</string>
     <string name="about">Haqqında</string>
     <string name="settings_app_language">Dil</string>
-    <string name="home_learn_apatch">APatch haqqında öyrənin</string>
+    <string name="home_learn_apatch">Dragon Patch haqqında öyrənin</string>
     <string name="about_source_code">&lt;p&gt;Mənbə koduna %1$s ünvanında baxın&lt;p/&gt;%2$s kanalımıza qoşulun&lt;p/&gt;%3$s qrupumuza qoşulun</string>
     <string name="system_default">Sistem defoltu</string>
     <string name="send_log">Günlükü göndərin</string>
@@ -32,7 +32,7 @@
     <string name="kpatch_version">Versiya: %s</string>
     <string name="kernel_patch">NüvəYamağı</string>
     <string name="android_patch">AndroidYamağı</string>
-    <string name="home_apatch_version">APatch versiyası</string>
+    <string name="home_apatch_version">Dragon Patch versiyası</string>
     <string name="home_ap_cando_install">Quraşdır</string>
     <string name="home_ap_cando_uninstall">Sil</string>
     <string name="patch_title">Yamaq</string>
@@ -58,7 +58,7 @@
     <string name="su_selinux_via_hook">Çəngəl ilə yan keçin</string>
     <string name="su_pkg_excluded_label">istisna</string>
     <string name="su_pkg_excluded_setting_title">Dəyişiklikləri istisna edin</string>
-    <string name="su_pkg_excluded_setting_summary">Bu seçimin aktivləşdirilməsi APatch-ə bu proqram üçün modullar tərəfindən hər hansı dəyişdirilmiş faylları bərpa etməyə imkan verəcək.</string>
+    <string name="su_pkg_excluded_setting_summary">Bu seçimin aktivləşdirilməsi Dragon Patch-ə bu proqram üçün modullar tərəfindən hər hansı dəyişdirilmiş faylları bərpa etməyə imkan verəcək.</string>
     <string name="su_show_system_apps">Sistem proqramlarını göstərin</string>
     <string name="su_hide_system_apps">Sistem proqramlarını gizlədin</string>
     <string name="su_refresh">Yeniləyin</string>
@@ -84,7 +84,7 @@
     <string name="reboot_edl">Təcili yükləmə rejiminə yenidən başlat</string>
     <string name="home_click_to_install">Quraşdırmaq üçün toxunun</string>
     <string name="settings">Ayarlar</string>
-    <string name="home_click_to_learn_apatch">APatch-in xüsusiyyətləri və necə istifadə olunacağını öyrənin</string>
+    <string name="home_click_to_learn_apatch">Dragon Patch-in xüsusiyyətləri və necə istifadə olunacağını öyrənin</string>
     <string name="home_manager_version">Menecer versiyası</string>
     <string name="kpm_kp_not_installed">KernelPatch quraşdırılmayıb</string>
     <string name="kpm_version">Versiya</string>
@@ -198,7 +198,7 @@
     <string name="about_telegram_channel">Telegram Kanalı</string>
     <string name="about_telegram_group">Telegram Qrupu</string>
     <string name="about_powered_by">%1$s tərəfindən gücləndirildi</string>
-    <string name="hide_apatch_manager">Gizli APatch Meneceri</string>
+    <string name="hide_apatch_manager">Gizli Dragon Patch Meneceri</string>
     <string name="log_saved">Qeydlər yaddaşda saxlandı</string>
     <string name="apm_action">Fəaliyyət</string>
     <string name="about_app_desc">Yalnızca sadələşdirilmiş kernel təsviri ilə kernel root həlli – sistem modullarını qoşmaq və kernel funksiyalarını ələ keçirmək imkanını təmin edir.</string>
@@ -357,8 +357,8 @@
     <string name="about_telegram_group_summary">Texniki müzakirələr üçün Telegram qrupuna qoşulun</string>
     <string name="settings_jailbreak_reboot_warning">Siz jailbreak rejimindəsiz. Yenidən başlatma root icazələrini itirəcək və cihaz işə düşdükdən sonra yenidən jailbreak etməli olacaqsınız. Yenə də yenidən başladılsın?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch standart interfeysi</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch standart interfeysi</string>
     <string name="mode_select_page_ota_url">Onlayn OTA linkindən çıxar və yamaqla</string>
     <string name="mode_install_method_ota_url_summary">Onlayn OTA linkindən Boot obrazını çıxarıb birbaşa yamaqlayın</string>
     <string name="action_enter_ota_url">OTA linkini daxil et</string>

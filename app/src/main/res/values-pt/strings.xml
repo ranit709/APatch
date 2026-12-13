@@ -9,8 +9,8 @@
     <string name="settings">Configurações</string>
     <string name="reboot_recovery">Reiniciar em modo de recuperação</string>
     <string name="about">Sobre</string>
-    <string name="home_learn_apatch">Aprender APatch</string>
-    <string name="home_click_to_learn_apatch">Aprenda sobre as características de APatch e como usar</string>
+    <string name="home_learn_apatch">Aprender Dragon Patch</string>
+    <string name="home_click_to_learn_apatch">Aprenda sobre as características de Dragon Patch e como usar</string>
     <string name="super_key">Chave de Segurança</string>
     <string name="patch_set_superkey">Definir Chave de Segurança</string>
     <string name="home_patch_next_step">Próximo passo</string>
@@ -54,7 +54,7 @@
     <string name="kpm_version">Versão</string>
     <string name="apm_downloading">Baixando o módulo \&quot;%s\&quot;…</string>
     <string name="about_source_code">&lt;p&gt;Veja o código-fonte em %1$s&lt;p/&gt;Participe do nosso canal %2$s&lt;p/&gt;Participe do nosso grupo %3$s</string>
-    <string name="home_apatch_version">Versão APatch</string>
+    <string name="home_apatch_version">Versão Dragon Patch</string>
     <string name="kpm_license">Licença</string>
     <string name="kpm_author">Autor</string>
     <string name="kpm_desc">Descrição</string>
@@ -62,7 +62,7 @@
     <string name="su_title">SuperUsuário</string>
     <string name="su_pkg_excluded_label">excluir</string>
     <string name="su_pkg_excluded_setting_title">Excluir modificações</string>
-    <string name="su_pkg_excluded_setting_summary">Ativar esta opção permitirá que o APatch restaure quaisquer ficheiros modificados pelos módulos deste app.</string>
+    <string name="su_pkg_excluded_setting_summary">Ativar esta opção permitirá que o Dragon Patch restaure quaisquer ficheiros modificados pelos módulos deste app.</string>
     <string name="su_show_system_apps">Mostrar apps do sistema</string>
     <string name="su_hide_system_apps">Ocultar apps do sistema</string>
     <string name="su_refresh">Atualizar</string>
@@ -355,8 +355,8 @@
     <string name="about_telegram_group_summary">Junte-se à comunidade para discussões</string>
     <string name="settings_jailbreak_reboot_warning">Você está no modo jailbreak. Reiniciar fará você perder o acesso root, e será necessário fazer o jailbreak novamente após o dispositivo iniciar. Reiniciar mesmo assim?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Interface padrão do APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Interface padrão do Dragon Patch</string>
     <string name="mode_select_page_ota_url">Extrair e aplicar patch de URL OTA</string>
     <string name="mode_install_method_ota_url_summary">Informe um link OTA online para extrair a imagem de boot e aplicar o patch diretamente</string>
     <string name="action_enter_ota_url">Inserir URL OTA</string>

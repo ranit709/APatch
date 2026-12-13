@@ -62,7 +62,7 @@
     <string name="patch_item_extra_author">Izstrādātājs:</string>
     <string name="home_selinux_status">SELinux statuss</string>
     <string name="home_selinux_status_disabled">Atspējots</string>
-    <string name="home_apatch_version">APatch versija</string>
+    <string name="home_apatch_version">Dragon Patch versija</string>
     <string name="kpm_load">Ielādēt</string>
     <string name="kpm_load_toast_succ">Veiksmīgi ielādēts</string>
     <string name="kpm_load_toast_failed">Neizdevās ielādēt</string>
@@ -115,11 +115,11 @@
     <string name="failure">Neizdevās</string>
     <string name="hide_apatch_dialog_new_manager_name">Jauns pārvaldnieka nosaukums</string>
     <string name="hide_apatch_dialog_summary">Tas tiks izmantots kā jaunais lietotnes nosaukums, kas redzams palaidējā</string>
-    <string name="hide_apatch_manager">Slēpt APatch pārvaldnieku</string>
+    <string name="hide_apatch_manager">Slēpt Dragon Patch pārvaldnieku</string>
     <string name="hide_apatch_manager_failure">Neizdevās noslēpt. Lūdzu, ziņojiet par kļūdu!</string>
     <string name="hide_apatch_manager_summary">Instalējiet starpnieka lietotni ar nejaušu pakotnes ID un pielāgotu lietotnes nosaukumu</string>
     <string name="home_click_to_install">Noklikšķiniet, lai instalētu</string>
-    <string name="home_click_to_learn_apatch">Uzziniet par APatch funkcijām un lietošanu</string>
+    <string name="home_click_to_learn_apatch">Uzziniet par Dragon Patch funkcijām un lietošanu</string>
     <string name="home_dialog_uninstall_all">Atinstalēt visu</string>
     <string name="home_dialog_uninstall_ap_only">Noņemt AndroidPatch</string>
     <string name="home_fingerprint">Pirkstu nospiedums</string>
@@ -128,7 +128,7 @@
     <string name="home_kernel">Kodola versija</string>
     <string name="home_kpatch_info_title">Informācija</string>
     <string name="home_kpatch_version">KernelPatch versija</string>
-    <string name="home_learn_apatch">Uzziniet par APatch</string>
+    <string name="home_learn_apatch">Uzziniet par Dragon Patch</string>
     <string name="home_more_menu_feedback_or_suggestion">Atsauksme vai ierosinājums</string>
     <string name="home_new_apatch_found">Pieejama jauna versija %s, noklikšķiniet, lai atjauninātu.</string>
     <string name="home_patch_next_step">Nākamais solis</string>
@@ -216,7 +216,7 @@
     <string name="settings_use_system_color_theme">Sistēmas krāsu tēma</string>
     <string name="settings_use_system_color_theme_summary">Izmantot sistēmas ģenerētu krāsu tēmu, pamatojoties uz pašreizējo fona attēlu</string>
     <string name="su_hide_system_apps">Slēpt sistēmas lietotnes</string>
-    <string name="su_pkg_excluded_setting_summary">Iespējojot šo opciju, APatch varēs atjaunot jebkurus failus, ko modificējuši šīs lietotnes moduļi.</string>
+    <string name="su_pkg_excluded_setting_summary">Iespējojot šo opciju, Dragon Patch varēs atjaunot jebkurus failus, ko modificējuši šīs lietotnes moduļi.</string>
     <string name="su_pkg_excluded_setting_title">Izslēgt modifikācijas</string>
     <string name="su_selinux_via_hook">Apiet ar hook</string>
     <string name="su_show_system_apps">Rādīt sistēmas lietotnes</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Pievienoties kopienai diskusijām</string>
     <string name="settings_jailbreak_reboot_warning">Jūs esat jailbreak režīmā. Pārstartēšana atņems root piekļuvi, un pēc ierīces startēšanas būs jāveic jailbreak vēlreiz. Vai tomēr pārstartēt?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch noklusējuma saskarne</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch noklusējuma saskarne</string>
     <string name="mode_select_page_ota_url">Izgūt un ielāpīt no OTA URL</string>
     <string name="mode_install_method_ota_url_summary">Ievadiet tiešsaistes OTA saiti, lai izgūtu Boot attēlu un ielāpītu to tieši</string>
     <string name="action_enter_ota_url">Ievadīt OTA saiti</string>

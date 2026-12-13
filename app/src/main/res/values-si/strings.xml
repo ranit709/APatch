@@ -3,7 +3,7 @@
     <string name="app_name" translatable="false">APatch</string>
     <string name="home">මුල් පිටුව</string>
     <string name="reboot">Restart කරන්න</string>
-    <string name="about">APatch පිළිබඳ</string>
+    <string name="about">Dragon Patch පිළිබඳ</string>
     <string name="super_key">මුරපදය</string>
     <string name="patch_set_superkey">නව මුර පදයක් සෑදීම</string>
     <string name="home_patch_set_key_desc">ඔබගේ මුරපදය ඇතුළත් කරන්න</string>
@@ -65,7 +65,7 @@
     <string name="kpm_desc">අවරෝහණ</string>
     <string name="su_title">රූට්</string>
     <string name="su_pkg_excluded_setting_summary">මොඩියුල්ස් සඳහා</string>
-    <string name="home_apatch_version">APatch අනුවාදය</string>
+    <string name="home_apatch_version">Dragon Patch අනුවාදය</string>
     <string name="home_kernel">කර්නල් එක</string>
     <string name="home_manager_version">කළමනාකරණයේ අනුවාදය</string>
     <string name="home_fingerprint">ආරක්ෂක සළකුණ</string>
@@ -187,7 +187,7 @@
     <string name="settings_night_theme_enabled">Dark theme එකදාමු</string>
     <string name="deep_purple_theme">Deep Purple Theme</string>
     <string name="green_theme">කොළ Theme</string>
-    <string name="hide_apatch_manager">APatch මැනේජර් හංගන්න</string>
+    <string name="hide_apatch_manager">Dragon Patch මැනේජර් හංගන්න</string>
     <string name="enable_web_debugging">WebView නිදොස්කරණය දාන්න</string>
     <string name="apm_webui_open">බලමු</string>
     <string name="enable_web_debugging_summary">WebUI නිදොස් කිරීමට භාවිතා කළ හැක, කරුණාකර අවශ්‍ය විට විතරක් දාගන්න.</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">තාක්ෂණික සාකච්ඡා සඳහා Telegram කණ්ඩායමට එක්වන්න</string>
     <string name="settings_jailbreak_reboot_warning">ඔබ දැන් ජේල්බ්‍රේක් මාදිලියේ සිටී. නැවත ආරම්භ කිරීමෙන් root අවසරය අහිමි වන අතර, උපාංගය ආරම්භ වූ පසු නැවත ජේල්බ්‍රේක් කළ යුතුය. එසේ නැවත ආරම්භ කරන්නද?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch පෙරනිමි අතුරුමුහුණත</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch පෙරනිමි අතුරුමුහුණත</string>
     <string name="mode_select_page_ota_url">OTA URL වෙතින් උපුටා ගෙන පැච් කරන්න</string>
     <string name="mode_install_method_ota_url_summary">OTA සබැඳියකින් Boot රූපය උපුටා ගෙන කෙලින්ම පැච් කරන්න</string>
     <string name="action_enter_ota_url">OTA සබැඳිය ඇතුළත් කරන්න</string>

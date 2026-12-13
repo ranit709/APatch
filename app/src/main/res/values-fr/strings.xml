@@ -24,7 +24,7 @@
     <string name="home_install_unknown">Non installé ou authentifié</string>
     <string name="kpatch_version">Version : %s</string>
     <string name="home_su_path">Exécutable su</string>
-    <string name="home_apatch_version">"Version d\'APatch"</string>
+    <string name="home_apatch_version">"Version d\'Dragon Patch"</string>
     <string name="apatch_version_update">Version : %1$s -&gt; %2$s</string>
     <string name="about_source_code">&lt;p&gt;Voir le code source sur %1$s&lt;p/&gt;Rejoindre notre canal %2$s&lt;p/&gt;Rejoindre notre groupe %3$s</string>
     <string name="patch_set_superkey">Initialiser la clé</string>
@@ -82,7 +82,7 @@
     <string name="kpm_apm_empty">Aucun module chargé</string>
     <string name="apm_failed_to_enable">"Impossible d\'activer le module \&quot;%s\&quot;"</string>
     <string name="kpm_args">Arguments</string>
-    <string name="su_pkg_excluded_setting_summary">"L\'activation de cette option permettra à APatch de restaurer tous les fichiers modifiés par les modules de cette application."</string>
+    <string name="su_pkg_excluded_setting_summary">"L\'activation de cette option permettra à Dragon Patch de restaurer tous les fichiers modifiés par les modules de cette application."</string>
     <string name="apm_remove">Désinstaller</string>
     <string name="su_pkg_excluded_setting_title">Exclure les modifications</string>
     <string name="apm_overlay_fs_not_available">Les modules sont indisponibles car OverlayFS est désactivé par le noyau !</string>
@@ -132,7 +132,7 @@
     <string name="patch_mode_uninstall_patch">Mode : Dépatch</string>
     <string name="patch_item_extra_version">Version :</string>
     <string name="patch_item_extra_args">Args :</string>
-    <string name="hide_apatch_manager">Masquer le gestionnaire APatch</string>
+    <string name="hide_apatch_manager">Masquer le gestionnaire Dragon Patch</string>
     <string name="setting_reset_su_new_path">nouveau chemin complet</string>
     <string name="patch_item_existed_extra_kpm">Existait</string>
     <string name="mode_select_page_select_file">Sélectionner une image boot à patcher</string>
@@ -355,8 +355,8 @@
     <string name="about_telegram_group_summary">Rejoignez notre communauté pour discuter</string>
     <string name="settings_jailbreak_reboot_warning">Vous êtes en mode jailbreak. Redémarrer vous fera perdre l\'accès root et vous devrez refaire le jailbreak après le démarrage de l\'appareil. Redémarrer quand même ?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Interface par défaut d\'APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Interface par défaut d\'Dragon Patch</string>
     <string name="mode_select_page_ota_url">Extraire et patcher depuis une URL OTA</string>
     <string name="mode_install_method_ota_url_summary">Extraire l\'image de démarrage depuis une URL OTA et la patcher directement</string>
     <string name="action_enter_ota_url">Saisir l\'URL OTA</string>

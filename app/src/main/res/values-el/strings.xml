@@ -13,8 +13,8 @@
     <string name="reboot_recovery">Επανεκκίνηση στο Recovery</string>
     <string name="reboot_download">Επανεκκίνηση για λήψη</string>
     <string name="about">Σχετικά με το</string>
-    <string name="home_learn_apatch">Μάθετε το APatch</string>
-    <string name="home_click_to_learn_apatch">Μάθετε για τα χαρακτηριστικά του APatch και πώς να το χρησιμοποιείτε</string>
+    <string name="home_learn_apatch">Μάθετε το Dragon Patch</string>
+    <string name="home_click_to_learn_apatch">Μάθετε για τα χαρακτηριστικά του Dragon Patch και πώς να το χρησιμοποιείτε</string>
     <string name="settings_app_language">Γλώσσα</string>
     <string name="patch">Επιδιόρθωση</string>
     <string name="apm">Ενότητα AP</string>
@@ -80,7 +80,7 @@
     <string name="apm_version">Έκδοση</string>
     <string name="apm_author">Δημιουργός</string>
     <string name="home_ap_cando_uninstall">Απεγκατάσταση</string>
-    <string name="home_apatch_version">Έκδοση APatch</string>
+    <string name="home_apatch_version">Έκδοση Dragon Patch</string>
     <string name="kpm_kp_not_installed">Το KernelPatch δεν έχει εγκατασταθεί</string>
     <string name="kpm_load_toast_succ">Επιτυχής φόρτωση</string>
     <string name="kpm_apm_empty">Δεν έχει φορτωθεί καμία ενότητα</string>
@@ -107,7 +107,7 @@
     <string name="purple_theme">Μώβ</string>
     <string name="crash_handle_title">Η εφαρμογή κατέρρευσε…</string>
     <string name="crash_handle_copy">Αντιγραφή αρχείου καταγραφής σφαλμάτων</string>
-    <string name="su_pkg_excluded_setting_summary">Η ενεργοποίηση αυτής της επιλογής θα επιτρέψει στο APatch να επαναφέρει τυχόν αρχεία που έχουν τροποποιηθεί από τις λειτουργικές μονάδες αυτής της εφαρμογής.</string>
+    <string name="su_pkg_excluded_setting_summary">Η ενεργοποίηση αυτής της επιλογής θα επιτρέψει στο Dragon Patch να επαναφέρει τυχόν αρχεία που έχουν τροποποιηθεί από τις λειτουργικές μονάδες αυτής της εφαρμογής.</string>
     <string name="settings_custom_color_theme">Χρώμα θέματος</string>
     <string name="blue_grey_theme">Μπλέ γκρί</string>
     <string name="enable_web_debugging_summary">Μπορεί να χρησιμοποιηθεί για εντοπισμό σφαλμάτων WebUI, Παρακαλώ ενεργοποιήσει μόνο όταν χρειάζεται.</string>
@@ -131,7 +131,7 @@
     <string name="home_device_info">Συσκευή</string>
     <string name="home_system_version">Έκδοση συστήματος</string>
     <string name="kpm_add_kpm">Προσθήκη KPM</string>
-    <string name="hide_apatch_manager">Απόκρυψη Διαχειριστή APatch</string>
+    <string name="hide_apatch_manager">Απόκρυψη Διαχειριστή Dragon Patch</string>
     <string name="hide_apatch_dialog_new_manager_name">Νέο όνομα διαχειριστή</string>
     <string name="hide_apatch_dialog_summary">Θα χρησιμοποιηθεί ως η νέα ετικέτα εφαρμογής που εμφανίζεται στο πρόγραμμα εκκίνησης</string>
     <string name="hide_apatch_manager_failure">Αποτυχία απόκρυψης, Παρακαλώ αναφέρετε το σφάλμα!</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Γίνετε μέλος της κοινότητάς μας για συζητήσεις</string>
     <string name="settings_jailbreak_reboot_warning">Βρίσκεστε σε λειτουργία jailbreak. Η επανεκκίνηση θα σας κάνει να χάσετε την πρόσβαση root και θα πρέπει να κάνετε ξανά jailbreak μετά την εκκίνηση της συσκευής. Να γίνει επανεκκίνηση;</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Προεπιλεγμένη διεπαφή APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Προεπιλεγμένη διεπαφή Dragon Patch</string>
     <string name="mode_select_page_ota_url">Εξαγωγή και τροποποίηση από URL OTA</string>
     <string name="mode_install_method_ota_url_summary">Εισαγάγετε σύνδεσμο OTA για εξαγωγή της εικόνας Boot και άμεση τροποποίηση</string>
     <string name="action_enter_ota_url">Εισαγωγή URL OTA</string>

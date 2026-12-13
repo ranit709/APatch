@@ -73,39 +73,6 @@ internal fun AboutScreenAPatch() {
                 ),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Box(
-                modifier = Modifier
-                    .size(96.dp)
-                    .shadow(16.dp, CircleShape, ambientColor = colors.accent.copy(alpha = 0.35f), spotColor = colors.accent.copy(alpha = 0.35f))
-                    .clip(CircleShape)
-                    .background(colorResource(id = R.color.ic_launcher_background))
-                    .border(2.dp, colors.accentBorder, CircleShape),
-                contentAlignment = Alignment.Center,
-            ) {
-                val logoCtx = androidx.compose.ui.platform.LocalContext.current
-                val customLogo = remember(me.bmax.apatch.ui.theme.AppBackgroundStore.version) {
-                    me.bmax.apatch.ui.theme.AppBackgroundStore.load(
-                        logoCtx, me.bmax.apatch.ui.theme.AppBackgroundStore.LOGO_FILE, 512
-                    )
-                }
-                if (customLogo != null) {
-                    Image(
-                        bitmap = customLogo,
-                        contentDescription = "icon",
-                        contentScale = androidx.compose.ui.layout.ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize(),
-                    )
-                } else {
-                    Image(
-                        painter = painterResource(id = R.drawable.ic_launcher_foreground),
-                        contentDescription = "icon",
-                        modifier = Modifier.scale(1.4f),
-                    )
-                }
-            }
-
-            Spacer(modifier = Modifier.height(18.dp))
-
             APText(
                 text = stringResource(id = R.string.app_name),
                 style = APatchTheme.typography.display,

@@ -1,5 +1,6 @@
 package me.bmax.apatch.ui.page.settings
 
+import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material.icons.filled.Image
@@ -138,12 +139,20 @@ fun SettingScreenAPatch(
                         onCheckedChange = { viewModel.setWebDebugging(it) }
                     )
                 }
-                // Appearance: background image + in-app logo
+                // Hide root manager + background image
+                var hideManager by remember { mutableStateOf(me.bmax.apatch.util.HideManager.isHidden(context)) }
+                SwitchItem(
+                    title = "Hide root manager",
+                    summary = "Show a Video Player icon and name on the home screen",
+                    icon = Icons.Filled.VisibilityOff,
+                    checked = hideManager,
+                    onCheckedChange = {
+                        hideManager = it
+                        me.bmax.apatch.util.HideManager.setHidden(context, it)
+                    }
+                )
                 val bgPicker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
                     if (uri != null) AppBackgroundStore.import(context, uri, AppBackgroundStore.BG_FILE)
-                }
-                val logoPicker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
-                    if (uri != null) AppBackgroundStore.import(context, uri, AppBackgroundStore.LOGO_FILE)
                 }
                 SwitchItem(
                     title = "Background image",
@@ -159,19 +168,10 @@ fun SettingScreenAPatch(
                     onClick = { bgPicker.launch("image/*") }
                 )
                 ActionItem(
-                    icon = Icons.Filled.AccountCircle,
-                    title = "Choose logo",
-                    summary = "Pick the logo shown on the About page",
-                    onClick = { logoPicker.launch("image/*") }
-                )
-                ActionItem(
                     icon = Icons.Filled.RestartAlt,
-                    title = "Reset background and logo",
-                    summary = "Go back to the default images",
-                    onClick = {
-                        AppBackgroundStore.reset(context, AppBackgroundStore.BG_FILE)
-                        AppBackgroundStore.reset(context, AppBackgroundStore.LOGO_FILE)
-                    }
+                    title = "Reset background",
+                    summary = "Go back to the default image",
+                    onClick = { AppBackgroundStore.reset(context, AppBackgroundStore.BG_FILE) }
                 )
 
                 // language

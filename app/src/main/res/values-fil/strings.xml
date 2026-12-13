@@ -19,7 +19,7 @@
     <string name="home_need_update">May update</string>
     <string name="home_patch_next_step">Susunod na hakbang</string>
     <string name="super_key">SuperKey</string>
-    <string name="home_apatch_version">Bersyon ng APatch</string>
+    <string name="home_apatch_version">Bersyon ng Dragon Patch</string>
     <string name="home_su_path">Naisasagawang su</string>
     <string name="home_ap_cando_install">I-install</string>
     <string name="home_ap_cando_update">I-update</string>
@@ -122,7 +122,7 @@
     <string name="green_theme">Berde</string>
     <string name="hide_apatch_dialog_new_manager_name">Bagong pangalan ng manager</string>
     <string name="hide_apatch_dialog_summary">Gagamitin ito bilang bagong label ng app na ipapakita sa launcher</string>
-    <string name="hide_apatch_manager">Itago ang APatch Manager</string>
+    <string name="hide_apatch_manager">Itago ang Dragon Patch Manager</string>
     <string name="hide_apatch_manager_failure">Hindi naitago. Mangyaring iulat ang bug!</string>
     <string name="hide_apatch_manager_summary">Mag-install ng proxy app na may random na package ID at custom na app label</string>
     <string name="home_ap_cando_reboot">I-reboot</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Sumali sa aming community para sa mga talakayan</string>
     <string name="settings_jailbreak_reboot_warning">Nasa jailbreak mode ka. Kapag nag-reboot, mawawala ang root access, at kailangan mong mag-jailbreak muli pagkatapos mag-boot ang device. Mag-reboot pa rin?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Default na interface ng APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Default na interface ng Dragon Patch</string>
     <string name="mode_select_page_ota_url">I-extract at i-patch mula sa OTA URL</string>
     <string name="mode_install_method_ota_url_summary">I-extract ang boot image mula sa OTA URL at i-patch nang direkta</string>
     <string name="action_enter_ota_url">Ilagay ang OTA URL</string>

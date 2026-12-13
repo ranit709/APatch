@@ -62,23 +62,6 @@ internal fun ThemeScreenAPatch(
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            APSettingsGroup(title = stringResource(R.string.settings_ui_mode)) {
-                DropdownItemAPatch(
-                    icon = Icons.Rounded.Dashboard,
-                    title = stringResource(R.string.settings_ui_mode),
-                    summary = if (state.uiMode == UiMode.APatch.value) {
-                        stringResource(R.string.settings_ui_mode_apatch_summary)
-                    } else {
-                        stringResource(R.string.settings_ui_mode_miuix_summary)
-                    },
-                    items = uiModes,
-                    selectedIndex = if (state.uiMode == UiMode.APatch.value) 0 else 1,
-                    onSelectedIndexChange = {
-                        actions.onSetUiMode(if (it == 0) UiMode.APatch.value else UiMode.Miuix.value)
-                    },
-                )
-            }
-
             APSettingsGroup(title = stringResource(R.string.settings_theme)) {
                 SwitchItem(
                     icon = Icons.Filled.BlurOn,

@@ -49,8 +49,8 @@
     <string name="settings_clear_super_key_dialog">متأكد إنك بدك تكمل؟</string>
     <string name="settings_check_update">تحقق من التحديثات</string>
     <string name="settings_check_update_summary">يتحقق تلقائيًا من التحديثات عند فتح التطبيق</string>
-    <string name="home_learn_apatch">تعرّف على APatch</string>
-    <string name="home_click_to_learn_apatch">اعرف مزايا APatch وكيفية استخدامه</string>
+    <string name="home_learn_apatch">تعرّف على Dragon Patch</string>
+    <string name="home_click_to_learn_apatch">اعرف مزايا Dragon Patch وكيفية استخدامه</string>
     <string name="about_source_code">&lt;p&gt;شوف الكود المصدري على %1$s&lt;p/&gt;انضم لقناة %2$s تبعنا&lt;p/&gt;انضم لمجموعة النقاش %3$s تبعنا</string>
     <string name="send_log">إرسال السجلات</string>
     <string name="save_log">حفظ السجلات</string>
@@ -122,7 +122,7 @@
     <string name="home_system_version">نسخة النظام</string>
     <string name="home_kpatch_version">نسخة KernelPatch</string>
     <string name="home_su_path">مسار su التنفيذي</string>
-    <string name="home_apatch_version">نسخة APatch</string>
+    <string name="home_apatch_version">نسخة Dragon Patch</string>
     <string name="kpm">وحدات النواة</string>
     <string name="kpm_kp_not_installed">KernelPatch غير مثبّت</string>
     <string name="kpm_add_kpm">إضافة وحدة نواة</string>
@@ -168,7 +168,7 @@
     <string name="su_selinux_via_hook">تجاوز عبر hook</string>
     <string name="su_pkg_excluded_label">استبعاد</string>
     <string name="su_pkg_excluded_setting_title">استبعاد التعديلات</string>
-    <string name="su_pkg_excluded_setting_summary">بتفعيل هالخيار، APatch بيرجّع أي ملفات عدّلتها وحدات هالتطبيق.</string>
+    <string name="su_pkg_excluded_setting_summary">بتفعيل هالخيار، Dragon Patch بيرجّع أي ملفات عدّلتها وحدات هالتطبيق.</string>
     <string name="su_show_system_apps">عرض تطبيقات النظام</string>
     <string name="su_hide_system_apps">إخفاء تطبيقات النظام</string>
     <string name="su_refresh">تحديث</string>
@@ -202,7 +202,7 @@
     <string name="meta_module_disabled">الوحدة مش مركّبة لأن الميتا موديول معطّل</string>
     <string name="meta_module_removed">الوحدة مش مركّبة لأن الميتا موديول رح ينحذف</string>
     <string name="no_meta_module_installed">الموديول ما انركب، لأن الميتا موديول مش منصّب</string>
-    <string name="hide_apatch_manager">إخفاء مدير APatch</string>
+    <string name="hide_apatch_manager">إخفاء مدير Dragon Patch</string>
     <string name="hide_apatch_manager_summary">تثبيت تطبيق وسيط بمعرّف حزمة عشوائي واسم تطبيق مخصص</string>
     <string name="hide_apatch_dialog_new_manager_name">اسم المدير الجديد</string>
     <string name="hide_apatch_dialog_summary">رح ينستخدم كاسم التطبيق الجديد اللي بيظهر باللانشر</string>
@@ -350,8 +350,8 @@
     <string name="about_telegram_group_summary">انضم لمجتمعنا للنقاش</string>
     <string name="settings_jailbreak_reboot_warning">أنت بوضع الجيلبريك. إعادة التشغيل رح تخليك تخسر صلاحيات الروت، ولازم تعمل جيلبريك من جديد بعد ما يشتغل الجهاز. بتحب تعيد التشغيل؟</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">واجهة APatch الافتراضية</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">واجهة Dragon Patch الافتراضية</string>
     <string name="mode_select_page_ota_url">استخراج وترقيع من رابط OTA</string>
     <string name="mode_install_method_ota_url_summary">إدخال رابط OTA لاستخراج صورة Boot وترقيعها مباشرة</string>
     <string name="action_enter_ota_url">أدخل رابط OTA</string>

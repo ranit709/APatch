@@ -868,7 +868,7 @@ fun APScaffold(
 ) {
     val colors = APatchTheme.colors
     val backdrop = rememberBlurBackdrop(LocalEnableBlur.current, containerColor)
-    val topBarBackground = if (backdrop != null) {
+    val topBarBackground = if (backdrop != null && !me.bmax.apatch.ui.theme.AppBackgroundStore.enabled) {
         Modifier.blurEffect(backdrop, blendColor = containerColor.copy(alpha = 0.8f))
     } else {
         Modifier.background(containerColor)

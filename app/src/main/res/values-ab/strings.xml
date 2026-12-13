@@ -52,8 +52,8 @@
     <string name="settings_clear_super_key_dialog">Ишәақәшахатәу шәара?</string>
     <string name="settings_check_update">Арҿыцрақәа рыгәаҭара</string>
     <string name="settings_check_update_summary">Априложениа аартра аамҭаз арҿыцрақәа авто-гәаҭара</string>
-    <string name="home_learn_apatch">APatch иеилышәкаа</string>
-    <string name="home_click_to_learn_apatch">APatch ахаҭашьақәеи ахархәарақәеи шәыԥшаа</string>
+    <string name="home_learn_apatch">Dragon Patch иеилышәкаа</string>
+    <string name="home_click_to_learn_apatch">Dragon Patch ахаҭашьақәеи ахархәарақәеи шәыԥшаа</string>
     <string name="about_source_code">&lt;p&gt;Акод %1$s ахь ахәаԥшра&lt;p/&gt;Иалахәы %2$s аканал&lt;p/&gt;Иалахәы %3$s агәыԥ</string>
     <string name="send_log">Ажурналқәа рышьҭра</string>
     <string name="save_log">Ажурналқәа реиқәырхара</string>
@@ -125,7 +125,7 @@
     <string name="home_system_version">Асистема аверсиа</string>
     <string name="home_kpatch_version">KernelPatch аверсиа</string>
     <string name="home_su_path">su амҩа</string>
-    <string name="home_apatch_version">APatch аверсиа</string>
+    <string name="home_apatch_version">Dragon Patch аверсиа</string>
     <string name="kpm">KPM</string>
     <string name="kpm_kp_not_installed">KernelPatch аинсталлациа амам</string>
     <string name="kpm_add_kpm">KPM ацҵара</string>
@@ -204,7 +204,7 @@
     <string name="meta_module_disabled">амодуль амонтированиа амуит, избанзар аметамодуль аанкылоуп</string>
     <string name="meta_module_removed">амодуль амонтированиа амуит, избанзар аметамодуль иаанкылоуп аԥхьаҟа</string>
     <string name="no_meta_module_installed">амодуль амонтированиа амуит, избанзар аметамодуль иқәымгылоуп</string>
-    <string name="hide_apatch_manager">APatch аменеџьер аҵәахра</string>
+    <string name="hide_apatch_manager">Dragon Patch аменеџьер аҵәахра</string>
     <string name="hide_apatch_manager_summary">Апрокси-апликациа ақәыргылара, апакет ID рандомтәуп, апликациа ахьӡ хазы иҟоуп.</string>
     <string name="hide_apatch_dialog_new_manager_name">Аменеџьер ахьӡ ҿыц</string>
     <string name="hide_apatch_dialog_summary">Ари аменеџьер ахьӡ ҿыц иаҳасабала аҳәынҵәаҟны иаарԥшуеит.</string>
@@ -350,8 +350,8 @@
     <string name="about_telegram_group_summary">Аиҿцәажәарақәа рзы ҳгәыԥ ахь шәала</string>
     <string name="settings_jailbreak_reboot_warning">Шәара шәыҟоуп jailbreak-режим аҟны. Арестарт ашьҭахь root-доступ ацәгьоит, аԥҳәыс аиҭарҿиара ашьҭахь еиҭа jailbreak азуртәуп. Арестарт азура шәҭахума?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">APatch астандарттә интерфейс</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Dragon Patch астандарттә интерфейс</string>
     <string name="mode_select_page_ota_url">OTA URL аҟынтәи аизгараи апатчраи</string>
     <string name="mode_install_method_ota_url_summary">OTA URL аҟынтәи Boot-имиџь аизгара, нас апатчра иаразнак</string>
     <string name="action_enter_ota_url">OTA URL иҭагала</string>

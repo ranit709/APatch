@@ -104,6 +104,7 @@ android {
     }
 
     defaultConfig {
+        applicationId = "ac.player.video.com"
         minSdk = androidMinSdkVersion
         targetSdk = androidTargetSdkVersion
         versionCode = managerVersionCode

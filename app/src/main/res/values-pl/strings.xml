@@ -7,9 +7,9 @@
     <string name="home">Pulpit</string>
     <string name="send_log">Prześlij logi</string>
     <string name="kpatch_version">Wersja: %s</string>
-    <string name="home_click_to_learn_apatch">Dowiedz się o funkcjach APatcha i jak go używać</string>
+    <string name="home_click_to_learn_apatch">Dowiedz się o funkcjach Dragon Patcha i jak go używać</string>
     <string name="home_installing">Instalowanie</string>
-    <string name="home_learn_apatch">Poznaj APatch</string>
+    <string name="home_learn_apatch">Poznaj Dragon Patch</string>
     <string name="home_click_to_install">Kliknij, aby zainstalować</string>
     <string name="about">Informacje</string>
     <string name="reboot">Uruchom ponownie</string>
@@ -29,7 +29,7 @@
     <string name="patch_title">Załataj</string>
     <string name="home_selinux_status_disabled">Wyłączony</string>
     <string name="home_selinux_status_enforcing">Wymuszony</string>
-    <string name="su_pkg_excluded_setting_summary">Włączenie tej opcji umożliwi APatch przywrócenie wszystkich plików zmodyfikowanych przez moduły tej aplikacji.</string>
+    <string name="su_pkg_excluded_setting_summary">Włączenie tej opcji umożliwi Dragon Patch przywrócenie wszystkich plików zmodyfikowanych przez moduły tej aplikacji.</string>
     <string name="su_title">Superużytkownik</string>
     <string name="kpm_version">Wersja</string>
     <string name="su_refresh">Odśwież</string>
@@ -65,7 +65,7 @@
     <string name="reboot_recovery">Restartuj do Recovery</string>
     <string name="patch_set_superkey">Ustaw SuperKey</string>
     <string name="reboot_bootloader">Restartuj do Bootloadera</string>
-    <string name="home_apatch_version">Wersja APatch</string>
+    <string name="home_apatch_version">Wersja Dragon Patch</string>
     <string name="apm_reboot_to_apply">Uruchom ponownie aby zadziałało</string>
     <string name="apm_empty">Brak zainstalowanych modułów</string>
     <string name="home_working">Włączony</string>
@@ -138,7 +138,7 @@
     <string name="kpm_add_kpm">Dodaj KPM</string>
     <string name="kpm_embed">Osadź</string>
     <string name="kpm_control">Kontrola</string>
-    <string name="hide_apatch_manager">Ukryj menedżer APatch</string>
+    <string name="hide_apatch_manager">Ukryj menedżer Dragon Patch</string>
     <string name="hide_apatch_manager_summary">Zainstaluj aplikację proxy z losowym ID pakietu i niestandardową etykietą</string>
     <string name="mode_select_page_install_inactive_slot_warning">Twoje urządzenie będzie **ZMUSZONE** do uruchomienia się w bieżącym nieaktywnym slocie po ponownym uruchomieniu!\nUżywaj tej opcji tylko po zakończeniu aktualizacji OTA.\nKontynuować?</string>
     <string name="about_telegram_channel">Kanał na Telegramie</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Dołącz do naszej społeczności, aby wziąć udział w dyskusjach</string>
     <string name="settings_jailbreak_reboot_warning">Jesteś w trybie jailbreak. Ponowne uruchomienie spowoduje utratę uprawnień root, a po uruchomieniu urządzenia trzeba będzie ponownie wykonać jailbreak. Czy na pewno chcesz uruchomić ponownie?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Domyślny interfejs APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Domyślny interfejs Dragon Patch</string>
     <string name="mode_select_page_ota_url">Wyodrębnij i patchuj z adresu URL OTA</string>
     <string name="mode_install_method_ota_url_summary">Wprowadź link do OTA online, aby bezpośrednio wyodrębnić obraz boot i go załatować</string>
     <string name="action_enter_ota_url">Wprowadź adres URL OTA</string>

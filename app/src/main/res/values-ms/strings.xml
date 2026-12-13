@@ -6,7 +6,7 @@
     <string name="reboot">But semula (Reboot)</string>
     <string name="settings">Tetapan</string>
     <string name="about">Perihal</string>
-    <string name="home_learn_apatch">Ketahui tentang APatch</string>
+    <string name="home_learn_apatch">Ketahui tentang Dragon Patch</string>
     <string name="reboot_recovery">But semula ke Recovery</string>
     <string name="kernel_patch">KernelPatch</string>
     <string name="android_patch">AndroidPatch</string>
@@ -18,7 +18,7 @@
     <string name="safe_mode">Mod Selamat</string>
     <string name="super_key">SuperKey</string>
     <string name="settings_app_language">Bahasa</string>
-    <string name="home_click_to_learn_apatch">Ketahui tentang ciri-ciri APatch dan cara menggunakannya</string>
+    <string name="home_click_to_learn_apatch">Ketahui tentang ciri-ciri Dragon Patch dan cara menggunakannya</string>
     <string name="system_default">Lalai sistem</string>
     <string name="home_installing">Memasang</string>
     <string name="apatch_version_update">Versi: %1$s -&gt; %2$s</string>
@@ -67,7 +67,7 @@
     <string name="patch">tampalan</string>
     <string name="apm_uninstall_failed">Gagal menyahpasang: %s</string>
     <string name="apm_uninstall_success">%s dinyahpasang</string>
-    <string name="apm_install">APatch</string>
+    <string name="apm_install">Dragon Patch</string>
     <string name="apm_version">Versi</string>
     <string name="apm_update">Kemas kini</string>
     <string name="about_app_desc">Penyelesaian root kernel dengan hanya imej kernel yang dipangkas, menyediakan keupayaan untuk memasang modul sistem dan mencangkuk fungsi kernel.</string>
@@ -114,10 +114,10 @@
     <string name="green_theme">Hijau</string>
     <string name="hide_apatch_dialog_new_manager_name">Nama pengurus baharu</string>
     <string name="hide_apatch_dialog_summary">Ia akan digunakan sebagai label aplikasi baharu yang ditunjukkan dalam pelancar</string>
-    <string name="hide_apatch_manager">Sembunyikan Pengurus APatch</string>
+    <string name="hide_apatch_manager">Sembunyikan Pengurus Dragon Patch</string>
     <string name="hide_apatch_manager_failure">Gagal menyembunyikan. Sila laporkan pepijat!</string>
     <string name="hide_apatch_manager_summary">Pasang aplikasi proksi dengan ID pakej rawak dan label aplikasi tersuai</string>
-    <string name="home_apatch_version">Versi APatch</string>
+    <string name="home_apatch_version">Versi Dragon Patch</string>
     <string name="home_device_info">Peranti</string>
     <string name="home_dialog_uninstall_all">Nyahpasang semua</string>
     <string name="home_dialog_uninstall_ap_only">Buang AndroidPatch</string>
@@ -214,7 +214,7 @@
     <string name="settings_use_system_color_theme_summary">Gunakan tema warna yang dijana oleh sistem berdasarkan kertas dinding semasa</string>
     <string name="su_hide_system_apps">Sembunyikan apl sistem</string>
     <string name="su_pkg_excluded_label">Kecualikan</string>
-    <string name="su_pkg_excluded_setting_summary">Mendayakan pilihan ini akan membenarkan APatch memulihkan sebarang fail yang diubah suai oleh modul apl ini.</string>
+    <string name="su_pkg_excluded_setting_summary">Mendayakan pilihan ini akan membenarkan Dragon Patch memulihkan sebarang fail yang diubah suai oleh modul apl ini.</string>
     <string name="su_pkg_excluded_setting_title">Kecualikan pengubahsuaian</string>
     <string name="su_refresh">Muat semula</string>
     <string name="su_selinux_via_hook">Pintasan melalui hook</string>
@@ -353,8 +353,8 @@
     <string name="about_telegram_group_summary">Sertai kumpulan Telegram untuk perbincangan teknikal</string>
     <string name="settings_jailbreak_reboot_warning">Anda dalam mod jailbreak. Memulakan semula akan menghilangkan akses root, dan anda perlu jailbreak semula selepas peranti dihidupkan. Mulakan semula juga?</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">APatch</string>
-    <string name="settings_ui_mode_apatch_summary">Antara muka lalai APatch</string>
+    <string name="settings_ui_name_apatch">Dragon Patch</string>
+    <string name="settings_ui_mode_apatch_summary">Antara muka lalai Dragon Patch</string>
     <string name="mode_select_page_ota_url">Ekstrak &amp; Patch daripada URL OTA</string>
     <string name="mode_install_method_ota_url_summary">Masukkan pautan OTA dalam talian untuk mengekstrak imej Boot dan patch terus</string>
     <string name="action_enter_ota_url">Masukkan URL OTA</string>
